@@ -3,7 +3,7 @@
 <h3 align="center"><i>I turn ideas into things that work.</i></h3>
 
 <p align="center">
-  <a href="www.linkedin.com/in/krishna-patel-68538732b">
+  <a href="https://www.linkedin.com/in/krishna-patel-68538732b">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:krishnapatel290107@gmail.com">
