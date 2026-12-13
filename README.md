@@ -74,6 +74,17 @@ A student resource portal built to make academic resources easier to find and ac
 </tr>
 </table>
 
+### 🌿 Birds & Bees Cafeto
+
+A modern, responsive café website concept for Birds & Bees Cafeto, Indore, featuring a nature-inspired design and an immersive browsing experience.
+
+**Tech Stack:**  
+`HTML` `CSS` `JavaScript` `Vercel`
+
+🌐 **[Live Website](YOUR_VERCEL_LINK)** · 💻 **[Source Code](YOUR_GITHUB_REPOSITORY_LINK)**
+
+> 🌱 Built to showcase café ambience, menu highlights, photo gallery, customer reviews, location, and WhatsApp reservations.
+
 > More projects coming as I keep building.
 
 
