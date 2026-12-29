@@ -88,18 +88,7 @@ A modern, responsive café website concept for Birds & Bees Cafeto, Indore, feat
 > More projects coming as I keep building.
 
 
-## 🔭 Currently Exploring
-
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Machine Learning fundamentals
-- 🐍 Python & problem solving
-- 📊 Data & algorithms
-- 🌐 Exploring web technologies
-- 🚀 Building small projects and learning by doing
-
-
-
-## 📚 My Approach
+# 📚 My Approach
 
 > Learn something → build something → break something → fix it → learn more.
 
