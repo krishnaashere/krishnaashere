@@ -95,17 +95,6 @@ A modern, responsive café website concept for Birds & Bees Cafeto, Indore, feat
 I learn by doing — exploring ideas, building projects, and figuring things out along the way.
 
 
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krishnaashere&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnaashere&theme=tokyonight&hide_border=true" />
-</p>
-
 ### 🌱 Still learning. Still building. Still figuring things out.
 
 
